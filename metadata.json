@@ -1,0 +1,6 @@
+{
+  "name": "Mechanical & Piping Portfolio & 3D Lab",
+  "description": "Interactive 3D Portfolio and Desalination Plant Lab for KRIM Mohammed Diyaa Eddine, Mechanical & Piping Engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
